@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu Dimsum Premium</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ff6b00,#ff2d55,#111);
+    overflow-x:hidden;
+}
+
+.bg-circle{
+    position:fixed;
+    border-radius:50%;
+    background:rgba(255,255,255,.08);
+    animation:float 8s infinite ease-in-out;
+}
+
+.c1{
+    width:250px;
+    height:250px;
+    top:5%;
+    left:-50px;
+}
+
+.c2{
+    width:180px;
+    height:180px;
+    right:-40px;
+    bottom:10%;
+}
+
+@keyframes float{
+    50%{
+        transform:translateY(-30px);
+    }
+}
+
+.header{
+    text-align:center;
+    padding:50px 20px;
+    color:white;
+}
+
+.header h1{
+    font-size:3.5rem;
+    text-transform:uppercase;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #fff;
+    }
+    to{
+        text-shadow:0 0 25px #ffeb3b;
+    }
+}
+
+.running-text{
+    margin-top:15px;
+    font-size:1.2rem;
+    font-weight:bold;
+    color:#ffeb3b;
+    white-space:nowrap;
+    overflow:hidden;
+}
+
+.running-text span{
+    display:inline-block;
+    padding-left:100%;
+    animation:marquee 12s linear infinite;
+}
+
+@keyframes marquee{
+    100%{
+        transform:translateX(-150%);
+    }
+}
+
+.container{
+    width:95%;
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding-bottom:50px;
+}
+
+.card{
+    width:320px;
+    background:rgba(255,255,255,.1);
+    backdrop-filter:blur(15px);
+    border-radius:30px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.4);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-15px) scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.content{
+    padding:20px;
+    color:white;
+    text-align:center;
+}
+
+.content h2{
+    margin-bottom:10px;
+    color:#ffeb3b;
+    animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+    50%{
+        transform:translateY(-5px);
+    }
+}
+
+.price{
+    font-size:1.8rem;
+    color:#ffeb3b;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    background:#ffeb3b;
+    color:#000;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+</style>
+</head>
+<body>
+
+<div class="bg-circle c1"></div>
+<div class="bg-circle c2"></div>
+
+<div class="header">
+    <h1>Menu Dimsum Premium</h1>
+
+    <div class="running-text">
+        <span>
+        🔥 Stock hari ini • Dimsum Ayam • Dimsum Udang • Dimsum Kepiting • Fresh Setiap Hari • Pesan Sekarang 🔥
+        </span>
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://cdn0-production-images-kly.akamaized.net/Cf-XSU6dsXnmFC3k2TR92UNKfM4=/0x243:800x694/640x360/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3183400/original/013991000_1595046354-shutterstock_1768782506.jpg" alt="Dimsum Ayam">
+
+        <div class="content">
+            <h2>Dimsum Ayam</h2>
+            <p>Ayam premium dengan tekstur lembut dan gurih.</p>
+            <div class="price">Rp 40.000</div>
+
+            <a href="https://wa.me/6281363740078" class="btn">
+                Pesan
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://asset.kompas.com/crops/p7g_c5C76u-vYeYiaLCxUgJRE68=/0x1:1000x668/750x500/data/photo/2020/05/29/5ed0b72445026.jpg" alt="Dimsum Udang">
+
+        <div class="content">
+            <h2>Dimsum Udang</h2>
+            <p>Udang segar pilihan dengan rasa yang nikmat.</p>
+            <div class="price">Rp 40.000</div>
+
+            <a href="https://wa.me/6281363740078" class="btn">
+                Pesan
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://cdn1-production-images-kly.akamaized.net/5UT_bqrb1aqfmy4ZCh5jXcqg6nA=/640x360/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4045755/original/090427100_1654629211-shutterstock_390423109.jpg" alt="Dimsum Kepiting">
+
+        <div class="content">
+            <h2>Dimsum Kepiting</h2>
+            <p>Kepiting gurih dengan cita rasa premium.</p>
+            <div class="price">Rp 40.000</div>
+
+            <a href="https://wa.me/6281363740078" class="btn">
+                Pesan
+            </a>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
